@@ -1,0 +1,12 @@
+
+
+@media (max-width: 992px) {
+    .hero{
+        padding-top: 20px !important;
+        
+    }
+
+    .area-head {
+    padding-top: 1rem !important;
+}
+}
